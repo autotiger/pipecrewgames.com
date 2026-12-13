@@ -1,7 +1,7 @@
 @font-face{font-family:Fredoka;src:url(/fonts/Fredoka.ttf) format("truetype");font-weight:300 700;font-display:swap}
 :root{color-scheme:light;--sky:#bfe6f5;--ink:#3a2a1a;--soft:#6b5640;--wood:#8a5a33;--green:#479c3a;--lawn:#5f9a46;--paper:#fbf7ee}
 *{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
 h1,h2,.brand,.sub,.button,.soon{font-family:Fredoka,system-ui,sans-serif}
 h1{font-size:clamp(34px,6vw,52px);line-height:1.05;margin:0 0 8px;font-weight:600}
 h2{font-size:22px;margin:32px 0 6px;font-weight:600}
@@ -13,7 +13,7 @@ a{color:#2f6f9f}
 .brand img{border-radius:8px}
 nav a{margin-left:20px;color:var(--ink);font-weight:600;text-decoration:none}
 nav a:hover,nav a:focus-visible{text-decoration:underline}
-main.wrap{padding:32px 20px 56px}
+main.wrap{padding:32px 20px 56px;flex:1 0 auto;width:100%}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
 .hero .icon{border-radius:28px;box-shadow:0 6px 18px #0002}
 .sub{font-size:24px;color:var(--wood);margin:0 0 16px;font-weight:500}
