@@ -13,7 +13,7 @@ a{color:#2f6f9f}
 .brand img{border-radius:8px}
 nav a{margin-left:20px;color:var(--ink);font-weight:600;text-decoration:none}
 nav a:hover,nav a:focus-visible{text-decoration:underline}
-main{padding:32px 20px 56px}
+main.wrap{padding:32px 20px 56px}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
 .hero .icon{border-radius:28px;box-shadow:0 6px 18px #0002}
 .sub{font-size:24px;color:var(--wood);margin:0 0 16px;font-weight:500}
